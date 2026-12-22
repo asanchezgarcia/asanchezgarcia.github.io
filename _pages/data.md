@@ -2,7 +2,7 @@
 layout: page
 permalink: /data/
 title: data
-description: Open datasets I have built or contributed to. Click on a card to access the data.
+description: Datasets I have had the pleasure of contributing to, together with wonderful colleagues and fellow academics. Click on a card to access the data.
 nav: true
 nav_order: 4
 ---
@@ -22,6 +22,7 @@ nav_order: 4
         {% for t in d.tags %}<span>{{ t }}</span>{% endfor %}
       </div>
       <p>{{ d.summary }}</p>
+      {% if d.role %}<p class="data-role">🤝 {{ d.role }}</p>{% endif %}
       {% if d.description %}
       <details class="data-more">
         <summary>More</summary>

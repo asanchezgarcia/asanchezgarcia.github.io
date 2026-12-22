@@ -4,6 +4,21 @@
 # A "📰 Press" button appears automatically for any article listed here.
 
 sanchezgarcia_rents_2026:
+  - outlet: El País (English edition)
+    title: "Does owning a home influence how Spaniards vote? The growing divide between homeowners and renters"
+    url: https://english.elpais.com/spain/2026-11-27/does-owning-a-home-influence-how-spaniards-vote-the-growing-divide-between-homeowners-and-renters.html
+    author: "Albero, F. and Cauduro, L."
+    date: 27/11/2026
+  - outlet: El País
+    title: "¿Ser propietario o inquilino influye en el voto? Lo que revela un estudio con más de 80 elecciones"
+    url: https://elpais.com/espana/2026-11-27/ser-propietario-o-inquilino-influye-en-el-voto-lo-que-revela-un-estudio-con-mas-de-80-elecciones.html
+    author: "Albero, F. and Cauduro, L."
+    date: 27/11/2026
+  - outlet: Coste de Oportunidad
+    title: "Cargas y ganancias. El vínculo entre el encarecimiento del alquiler y el voto en Madrid"
+    url: https://costedeoportunidad.com/cargas-y-ganancias
+    author: "Sánchez-García, Á. and Marcos-Marne, H."
+    date: 12/11/2026
   - outlet: eldiario.es
     title: "El estudio que descubre cómo influye el 'efecto alquiler' en el voto de Madrid, según el barrio en el que vivas"
     url: https://www.eldiario.es/madrid/somos/estudio-descubre-influye-voto-madrid-efecto-alquiler-barrio-vivas_1_12961596.html

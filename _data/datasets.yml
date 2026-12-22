@@ -27,3 +27,16 @@
     Gutiérrez, J. M., Llamazares, I., Lisi, M., Manrique García, M. A., Marcos-Marne, H., & Plaza-Colodro, C. (2024).
     Populist Attitudes and Political Preferences after the Great Recession: Spain (2020), Argentina (2020),
     Italy (2020), Portugal (2020), and Germany (2021) (V2) [Data set]. Harvard Dataverse. https://doi.org/10.7910/DVN/GQ89SK
+
+- title: "ATTClimate panel survey"
+  subtitle: "Political Attitudes, Climate Change, and Support for Mitigation Policies · Spain (2023–2025)"
+  image: attclimate.jpg
+  year: 2025
+  tags: [Panel survey, Spain, Climate attitudes]
+  summary: >
+    A four-wave Spanish panel survey (2023–2025) on political attitudes, climate change and
+    support for climate mitigation policies.
+  role: >
+    I took part in Wave 4 (POLGEO), which was later integrated into the ATTClimate project.
+  url: https://attclimate.net
+  repository: ATTClimate

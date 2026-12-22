@@ -13,6 +13,31 @@
 
 
 press:
+  - date: 2026-11-30
+    outlet: "Expresso"
+    title: "Jovens, abstencionistas e antigos eleitores socialistas: quem criou o mapa de uma Espanha azul e “geograficamente desigual”"
+    url: https://expresso.pt/espanha/2026-11-30-jovens-abstencionistas-e-antigos-eleitores-socialistas-quem-criou-o-mapa-de-uma-espanha-azul-e-geograficamente-desigual-208d5436
+    author: "Maldonado Vasconcelos, C. and Miguel Rosa, S."
+  - date: 2026-11-28
+    outlet: "Al Jazeera"
+    title: "Two visions of Spain collide as voters weigh PM Sanchez’s record"
+    url: https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record
+    author: "Pietromarchi, V."
+  - date: 2026-11-28
+    outlet: "El Norte de Castilla"
+    title: "En busca del Ohio español: los municipios que más se parecen al país cuando votan"
+    url: https://www.elnortedecastilla.es/elecciones/generales/busca-ohio-espanol-municipios-parecen-pais-votan-20261128001109-ntrc.html
+    author: "Villar, G. and Fuente, A."
+  - date: 2026-11-27
+    outlet: "Dagsavisen"
+    title: "Boligkrise og innvandring kan sende Spania mot høyre"
+    url: https://www.dagsavisen.no/nyheter/boligkrise-og-innvandring-kan-sende-spania-mot-hoyre/10653522
+    author: "Skre, R."
+  - date: 2026-11-21
+    outlet: "El País"
+    title: "La gran batalla de PSOE, PP y Vox por los votos decisivos de las provincias pequeñas y medianas"
+    url: https://elpais.com/espana/elecciones-generales/2026-11-21/la-gran-batalla-de-psoe-pp-y-vox-por-los-votos-decisivos-de-las-provincias-pequenas-y-medianas.html
+    author: "Navarro, J."
   - date: 2026-07-19
     outlet: "Jornal de Notícias"
     title: "Gabriel Rufián, o independentista bom orador que sonha unir a Esquerda espanhola"
@@ -130,6 +155,11 @@ press:
     author: "Posada, A."
 
 radio:
+  - date: 2024-10-02
+    outlet: "RNE (Spanish National Radio)"
+    title: "Álvaro Sánchez-García en la cuarta hora de Las Mañanas de RNE"
+    url: https://www.rtve.es/play/audios/las-mananas-de-rne-josep-cuni/cuarta-hora-02-10-24/16270551/
+    author: "Cuní, J."
   - date: 2024-06-07
     outlet: "Cadena SER"
     title: "La Ventana Castilla y León"

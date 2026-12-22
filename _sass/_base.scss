@@ -2020,3 +2020,26 @@ details.working-papers .wp-item {
     border-color: var(--global-text-color);
   }
 }
+
+// About page: favourite song
+.story .song {
+  margin-top: 2rem;
+
+  .song-caption {
+    margin-bottom: 0.6rem;
+  }
+
+  .spotify-embed {
+    width: 100%;
+    border: 0;
+    border-radius: 12px;
+  }
+}
+
+// Data page: contribution note
+.data-card .data-role {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  border-left: 3px solid var(--global-theme-color);
+  padding-left: 0.6rem;
+}

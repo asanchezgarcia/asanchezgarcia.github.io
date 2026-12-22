@@ -89,6 +89,11 @@ nav_order: 1
         </div>
       </div>
     </div>
+
+    <div class="song">
+      <p class="song-caption">🔁 If I could only keep one song on repeat for the rest of my life, it would be this one:</p>
+      <iframe class="spotify-embed" title="Mr. Brightside – The Killers (Spotify)" src="https://open.spotify.com/embed/track/003vvx7Niy0yvhvHt4a68B?utm_source=generator" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </div>
   </section>
 
 </div>
